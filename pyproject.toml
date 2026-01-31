@@ -31,7 +31,7 @@ dependencies = [
 ]
 
 [project.scripts]
-uPip = "uPip.cli:processInput"
+uPip = "universalPip.cli:processInput"
 
 [project.urls]
 Homepage = "https://github.com/MaximeLeMagicien/uPip"
